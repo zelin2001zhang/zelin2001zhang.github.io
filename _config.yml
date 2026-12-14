@@ -23,7 +23,7 @@ repository               : "zelin2001zhang/zelin2001zhang.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Zelin Zhang"
   pronouns         : # example: "she/her"  
   bio              : "PhD student, Electronic and Electrical Engineering, UCL"
@@ -31,6 +31,7 @@ author:
   employer         : "University College London"
   uri              : # URL
   email            : "zelin_zhang@outlook.com"
+  cv               : "/files/CV_Zelin_Zhang.pdf"
 
   # Academic websites
   academia         : # URL
@@ -51,7 +52,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "zelin2001zhang"
+  github           : # Username
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
