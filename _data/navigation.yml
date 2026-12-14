@@ -1,3 +1,6 @@
 main:
   - title: "CV"
     url: /cv/
+
+  - title: "PhD Opportunities"
+    url: /opportunities/

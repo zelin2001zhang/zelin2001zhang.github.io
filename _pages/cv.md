@@ -21,7 +21,7 @@ redirect_from:
 
 <div class="zz-entry">
   <div class="zz-main">
-    <div class="zz-title"><a href="https://www.uwo.ca">Western University, Canada (UWO)</a></div>
+    <div class="zz-title">Western University, Canada (UWO)</div>
     <div class="zz-sub">M.E.Sc. (thesis-based, ≈ UK MRes) in Electrical and Computer Engineering</div>
     <div class="zz-detail">Full scholarship (CA$43,000) · NSERC Discovery Grant and Canada Research Chairs Program<br>Supervisor: <a href="https://orcid.org/0000-0002-5343-6823">Dr. Yili Kelly Tang</a><br>Thesis: <em>A Deep Learning Framework for Automated Railway Inspection of Track Environments</em><br>Thesis examiners: Dr. Soodeh Nikan, Dr. Yimin Yang and Prof. Saber Moradi</div>
   </div>
@@ -30,7 +30,7 @@ redirect_from:
 
 <div class="zz-entry">
   <div class="zz-main">
-    <div class="zz-title"><a href="https://www.uwo.ca">Western University, Canada (UWO)</a></div>
+    <div class="zz-title">Western University, Canada (UWO)</div>
     <div class="zz-sub">M.Eng. (course-based, ≈ UK MSc) in Electrical and Computer Engineering</div>
     <div class="zz-detail">GPA: 3.86 / 4.0 (≈ UK Distinction)</div>
   </div>
