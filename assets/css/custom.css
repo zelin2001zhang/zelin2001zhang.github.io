@@ -1,0 +1,122 @@
+/* Custom layout for the home and CV pages.
+   Uses the theme's colour variables, so it works in light and dark mode. */
+
+.zz-intro p {
+  line-height: 1.7;
+  margin-bottom: 0.9em;
+}
+
+/* Section headings */
+.page__content h2.zz-h2 {
+  margin: 2.4em 0 1.1em;
+  padding-bottom: 0.4em;
+  font-size: 0.95em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--global-border-color);
+}
+.page__content h2.zz-h2:first-child { margin-top: 0.5em; }
+
+/* Research-interest chips */
+.zz-chips { margin: 0; padding: 0; }
+.zz-chips span {
+  display: inline-block;
+  margin: 0 0.4em 0.55em 0;
+  padding: 0.2em 0.8em;
+  font-size: 0.82em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+}
+
+/* Generic entry: content on the left, date and place on the right */
+.zz-entry {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5em;
+  margin-bottom: 1.4em;
+}
+.zz-main { flex: 1; min-width: 0; }
+.zz-meta {
+  flex: 0 0 auto;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 0.82em;
+  line-height: 1.6;
+  color: var(--global-text-color-light);
+}
+.zz-title { font-weight: 700; line-height: 1.45; }
+.zz-sub { font-size: 0.92em; margin-top: 0.1em; }
+.zz-detail {
+  font-size: 0.85em;
+  margin-top: 0.3em;
+  line-height: 1.6;
+  color: var(--global-text-color-light);
+}
+.zz-main ul {
+  margin: 0.45em 0 0 1.1em;
+  padding: 0;
+  font-size: 0.88em;
+  line-height: 1.6;
+}
+.zz-main li { margin-bottom: 0.3em; }
+
+/* Publications */
+.zz-pub {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 1.5em;
+}
+.zz-tag {
+  flex: 0 0 2.8em;
+  height: fit-content;
+  margin-top: 0.15em;
+  padding: 0.15em 0;
+  text-align: center;
+  font-size: 0.72em;
+  font-weight: 700;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+}
+.zz-pub-title { font-weight: 700; line-height: 1.45; }
+.zz-pub-authors { font-size: 0.88em; margin-top: 0.25em; }
+.zz-pub-venue {
+  font-size: 0.88em;
+  font-style: italic;
+  color: var(--global-text-color-light);
+}
+.zz-status {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.5em;
+  font-size: 0.8em;
+  font-style: normal;
+  border: 1px solid var(--global-border-color);
+  border-radius: 3px;
+}
+.zz-links { margin-top: 0.45em; }
+.zz-links a,
+a.zz-button {
+  display: inline-block;
+  margin-right: 0.45em;
+  padding: 0.1em 0.65em;
+  font-size: 0.78em;
+  text-decoration: none;
+  border: 1px solid var(--global-link-color);
+  border-radius: 4px;
+}
+.zz-links a:hover,
+a.zz-button:hover { text-decoration: none; opacity: 0.8; }
+a.zz-button { font-size: 0.85em; padding: 0.3em 0.9em; }
+
+/* Skills table on the CV page */
+.zz-skills { display: grid; grid-template-columns: 9em 1fr; gap: 0.5em 1em; font-size: 0.9em; }
+.zz-skills dt { font-weight: 700; }
+.zz-skills dd { margin: 0; }
+
+/* Narrow screens: stack date/place under the content */
+@media (max-width: 640px) {
+  .zz-entry { flex-direction: column; gap: 0.15em; }
+  .zz-meta { text-align: left; white-space: normal; order: -1; }
+  .zz-skills { grid-template-columns: 1fr; }
+}
