@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Zelin Zhang"
+title                    : "Zelin Zhang (张泽林)"
 title_separator          : "-"
-name                     : &name "Zelin Zhang"
+name                     : &name "Zelin Zhang (张泽林)"
 description              : &description "Personal academic website of Zelin Zhang"
 url                      : https://zelin2001zhang.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,7 +24,7 @@ repository               : "zelin2001zhang/zelin2001zhang.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Zelin Zhang"
+  name             : "Zelin Zhang (张泽林)"
   pronouns         : # example: "she/her"  
   bio              : "PhD student, Electronic and Electrical Engineering, UCL"
   location         : "London, UK"
@@ -67,7 +67,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "zelin-zhang-0a58a2297"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

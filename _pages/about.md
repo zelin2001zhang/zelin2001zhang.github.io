@@ -10,7 +10,7 @@ redirect_from:
 <div class="zz-intro">
 <p>I am a PhD student in the Department of Electronic and Electrical Engineering at <strong>University College London (UCL)</strong>.</p>
 <p>Before UCL, I completed a thesis-based M.E.Sc. in Electrical and Computer Engineering at <strong><a href="https://www.uwo.ca">Western University, Canada</a></strong>, where I worked in the <a href="https://www.mobility-tech.ai/people">Mobility Technology Research Group (MoTech)</a> under the supervision of <a href="https://orcid.org/0000-0002-5343-6823">Dr. Yili Kelly Tang</a>. My master's research, funded by National Railway Canada, developed AI methods for railway track inspection: camera-based deep learning for fine-grained inspection of small track components, radar for detecting obstacles above the track, and 3D reconstruction of track from LiDAR point clouds.</p>
-<p>Earlier, I received my B.Sc. in Telecommunications Engineering from <a href="https://www.qmul.ac.uk/eecs/">Queen Mary University of London (QMUL)</a> through its <a href="https://www.qmul.ac.uk/eecs/china/">joint programme</a> with Beijing University of Posts and Telecommunications (BUPT), where my dissertation was advised by Dr. Qianni Zhang.</p>
+<p>Earlier, I received my B.Sc. in Telecommunications Engineering from <a href="https://www.qmul.ac.uk/eecs/">Queen Mary University of London (QMUL)</a> through its <a href="https://www.qmul.ac.uk/eecs/china/">joint programme</a> with Beijing University of Posts and Telecommunications (BUPT), where my dissertation was advised by <a href="https://www.qmul.ac.uk/eecs/people/profiles/zhangqianni.html">Dr. Qianni Zhang</a>.</p>
 </div>
 
 <h2 class="zz-h2">Awards</h2>
@@ -88,7 +88,7 @@ redirect_from:
   <div class="zz-main">
     <div class="zz-title"><a href="https://www.qmul.ac.uk/eecs/">Queen Mary University of London</a></div>
     <div class="zz-sub">B.Sc. in Telecommunications Engineering</div>
-    <div class="zz-detail"><a href="https://www.qmul.ac.uk/eecs/china/">Joint programme</a> with Beijing University of Posts and Telecommunications (BUPT)<br>Dissertation advisor: Dr. Qianni Zhang</div>
+    <div class="zz-detail"><a href="https://www.qmul.ac.uk/eecs/china/">Joint programme</a> with Beijing University of Posts and Telecommunications (BUPT)<br>Dissertation advisor: <a href="https://www.qmul.ac.uk/eecs/people/profiles/zhangqianni.html">Dr. Qianni Zhang</a></div>
   </div>
   <div class="zz-meta">Sep 2019 – Jun 2023<br>Beijing &amp; London</div>
 </div>
